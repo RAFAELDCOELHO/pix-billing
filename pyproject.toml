@@ -5,7 +5,7 @@ description = "PIX Billing Stack — open-source billing API for Brazilian PIX p
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
-authors = [{ name = "Julio Coelho", email = "juliorcoelho@gmail.com" }]
+authors = [{ name = "Rafael D. Coelho", email = "RAFAELDCOELHO@users.noreply.github.com" }]
 dependencies = [
   "fastapi>=0.115",
   "uvicorn[standard]>=0.32",
